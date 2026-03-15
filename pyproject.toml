@@ -1,8 +1,3 @@
-[project.scripts]
-vd-games = "VD_games.scripts.VD_main:main"
-[project.scripts]
-vd-games = "VD_games.scripts.VD_main:main"
-vd-even = "VD_games.scripts.VD_even:main"
 [project]
 name = "games-project"
 version = "0.1.0"
@@ -23,6 +18,8 @@ packages = ["VD_games"]
 [project.scripts]
 vd-games = "VD_games.scripts.VD_main:main"
 vd-even = "VD_games.scripts.VD_even:main"
+vd-calc = "VD_games.scripts.VD_calc:main"
+vd-gcd = "VD_games.scripts.VD_gcd:main"
 
 [dependency-groups]
 dev = [
