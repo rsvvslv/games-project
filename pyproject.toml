@@ -1,10 +1,17 @@
+[project.scripts]
+vd-games = "VD_games.scripts.VD_main:main"
+[project.scripts]
+vd-games = "VD_games.scripts.VD_main:main"
+vd-even = "VD_games.scripts.VD_even:main"
 [project]
 name = "games-project"
 version = "0.1.0"
 description = "VD games project"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "prompt>=0.4.1",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -15,3 +22,9 @@ packages = ["VD_games"]
 
 [project.scripts]
 vd-games = "VD_games.scripts.VD_main:main"
+vd-even = "VD_games.scripts.VD_even:main"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.2",
+]
