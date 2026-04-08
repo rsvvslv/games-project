@@ -1,7 +1,7 @@
 [project]
 name = "games-project"
 version = "0.1.0"
-description = "VD games project"
+description = "VD games project - Brain Games Collection"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -20,6 +20,8 @@ vd-games = "VD_games.scripts.VD_main:main"
 vd-even = "VD_games.scripts.VD_even:main"
 vd-calc = "VD_games.scripts.VD_calc:main"
 vd-gcd = "VD_games.scripts.VD_gcd:main"
+vd-progression = "VD_games.scripts.VD_progression:main"
+vd-prime = "VD_games.scripts.VD_prime:main"
 
 [dependency-groups]
 dev = [
